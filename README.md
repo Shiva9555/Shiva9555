@@ -3,10 +3,12 @@
 🟢 **Open to Full-Time Roles • Immediate Joiner**  
 📍 **Open to Relocate:** Bengaluru • Hyderabad • Mumbai • Delhi NCR *(WFO / Hybrid)*  
 **AI/ML Engineer • Data Scientist • Python & Backend Developer**  
-M.Tech (CSE, 2026–2028) · B.Tech CSE (Data Science, 2026 — First Class with Distinction) · St. Johns College of Engineering & Technology (Autonomous), JNTUA  
-📞 [+91 6302823022](tel:+916302823022) · ✉️ [Kuruvasiva1310@gmail.com](mailto:Kuruvasiva1310@gmail.com)
+📞 [+91 6302823022](tel:+916302823022) · ✉️ [Kuruvasiva1310@gmail.com](mailto:Kuruvasiva1310@gmail.com) · 🌐 **[Official Portfolio](https://shiva9555.github.io/kuruva-siva/)** · 📄 **[Resume PDF](https://shiva9555.github.io/kuruva-siva/assets/Kuruva_Siva_Resume.pdf)**
 
-🌐 **Live Portfolio:** https://shiva9555.github.io/kuruva-siva/ · 📄 **[Download Resume (PDF)](https://shiva9555.github.io/kuruva-siva/assets/Kuruva_Siva_Resume.pdf)**
+---
+
+### Summary
+AI/ML Engineer and M.Tech (CSE) scholar specializing in turning machine learning, deep learning, and agentic AI models into deployed, production-ready systems using Python, TensorFlow, XGBoost, and Node.js. Published IJIRT 2026 researcher (**98.99% accuracy** ad-click fraud pipeline on **64,724+ records**) and creator of **Twiggy Genie**, a live MCP server and AI agent with code-enforced security guardrails. NASSCOM FutureSkills certified (**81/100**) and 3× ISRO/IIRS credentialed with hands-on experience across **8 internships**; immediate joiner open to Bengaluru, Hyderabad, Mumbai, and Delhi NCR.
 
 ---
 
@@ -32,16 +34,21 @@ M.Tech (CSE, 2026–2028) · B.Tech CSE (Data Science, 2026 — First Class with
 
 ---
 
-### Technical Skills
-- **Languages & DBs:** Python, SQL, Java, TypeScript, JavaScript (ES6+), HTML5, CSS3, MySQL, Oracle DB, SQLite
-- **AI, ML & DL:** Scikit-Learn, TensorFlow, Keras, XGBoost, Isolation Forest, Transfer Learning (MobileNetV2/VGG16/ResNet50), NLP, Feature Engineering, Cross-Validation, Hyperparameter Tuning
-- **GenAI & Agentic AI:** Model Context Protocol (MCP), AI Agents, Tool Calling & Orchestration, Streamable HTTP, Prompt Engineering, Prompt-Injection Defense, LLM Workflows
-- **Backend & Full-Stack:** Node.js, Flask, Django, React.js, Vite, REST APIs, SSE Streaming, RBAC, Bearer Token Auth
-- **Data, BI & Geospatial:** Pandas, NumPy, Power BI, Tableau, Chart.js, Leaflet.js, GIS/Remote Sensing, ETL, EDA
-- **Security, Cloud & Dev Tools:** AES-256-GCM, RSA-2048, Fernet, bcrypt / TOTP (3FA), Docker, Render, Git & GitHub Pages, Cisco CCNA (ITN & SRWE), IoT Fundamentals
+### Experience (Latest First)
+- **DataMites** — AI/ML Project Trainee *(Jan 2026 – May 2026)*
+- **Exposys Data Labs** — Cybersecurity & ML Developer *(Mar 2026 – Apr 2026)*
+- **SmartBridge × APSCHE** — AI & ML Long-Term Intern *(Mar 2026 • 240 hrs)*
+- **Cognifyz Technologies** — Data Analysis Intern *(Mar 2026)*
+- **AMDOX Technologies** — UI/UX Design Intern & Trainee *(Dec 2025 – Mar 2026)*
+- **Codveda Technologies** — Python Development Intern *(Jan 2026 – Feb 2026)*
+- **SkillDzire × AICTE** — Web Development Intern *(May 2025 – Jun 2025)*
+- **Edu-versity × SunAmps** — Data Science Intern & Trainee *(Oct 2024 – Nov 2024)*
 
-### Credentials (20 Verified)
-3× **ISRO / IIRS** (Grade A, 100% Att.) · **NASSCOM FutureSkills Prime** (81/100) · **NPTEL Elite — IIT Kharagpur** (70%) · **SmartBridge × APSCHE** (240 hrs) · **DataMites** · **Exposys Data Labs** · **Cognifyz** · **Codveda** · **AMDOX** · **SkillDzire × AICTE** · **Edu-versity × SunAmps** · **IBM SkillsBuild** · **Cisco CCNA**
+### Education
+- **M.Tech in Computer Science (CSE)** *(2026 – 2028, Expected)* — St. Johns College of Engineering & Technology (Autonomous), Yemmiganur, Kurnool, JNTUA
+- **B.Tech — Computer Science (Data Science)** *(2022 – 2026)* — St. Johns College of Engineering & Technology (Autonomous), JNTUA *(First Class with Distinction, 70.83%)*
+- **Intermediate (Class XII)** *(2022)* — APOSS Amaravati • Krishnaveni Vocational Junior College, Kurnool
+- **SSC (Class X)** *(2018)* — Board of Secondary Education, AP • Sri Chaitanya E.M. High School, Kurnool *(GPA 9.0 / 10)*
 
 ### Connect
-[Portfolio](https://shiva9555.github.io/kuruva-siva/) · [Resume PDF](https://shiva9555.github.io/kuruva-siva/assets/Kuruva_Siva_Resume.pdf) · [Instagram (@classic_rider_x)](https://www.instagram.com/classic_rider_x) · [LinkedIn](https://www.linkedin.com/in/kuruva-siva-807b10451) · [YouTube (@KuruvaSiva-n6o)](https://www.youtube.com/@KuruvaSiva-n6o) · [X](https://x.com/shig4cdt5vdjm6v) · [Gamma](https://kuruva-siva-job9h6h.gamma.site/)
+[Portfolio](https://shiva9555.github.io/kuruva-siva/) · [LinkedIn](https://www.linkedin.com/in/kuruva-siva-807b10451) · [Resume PDF](https://shiva9555.github.io/kuruva-siva/assets/Kuruva_Siva_Resume.pdf) · [YouTube (@KuruvaSiva-n6o)](https://www.youtube.com/@KuruvaSiva-n6o) · [Instagram (@classic_rider_x)](https://www.instagram.com/classic_rider_x) · [X](https://x.com/shig4cdt5vdjm6v) · [Gamma](https://kuruva-siva-job9h6h.gamma.site/)
