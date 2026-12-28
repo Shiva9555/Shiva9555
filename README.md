@@ -8,7 +8,7 @@
 ---
 
 ### Summary
-AI/ML Engineer and M.Tech (CSE) scholar specializing in turning machine learning, deep learning, and agentic AI models into deployed, production-ready systems using Python, TensorFlow, XGBoost, and Node.js. Published IJIRT 2026 researcher (**98.99% accuracy** ad-click fraud pipeline on **64,724+ records**) and creator of **Twiggy Genie**, a live MCP server and AI agent with code-enforced security guardrails. NASSCOM FutureSkills certified (**81/100**) and 3× ISRO/IIRS credentialed with hands-on experience across **8 internships**; immediate joiner open to Bengaluru, Hyderabad, Mumbai, and Delhi NCR.
+AI/ML Engineer and M.Tech (CSE) scholar specializing in turning machine learning, deep learning, and agentic AI models into deployed, production-ready systems using Python, TensorFlow, XGBoost, and Node.js. Published IJIRT 2026 researcher (**98.99% accuracy** ad-click fraud pipeline on **64,724+ records**) and creator of **Twiggy Genie**, a live MCP server and AI agent with code-enforced security guardrails. 2× NASSCOM FutureSkills **GOLD** certified (**98/100** Data Science, **85/100** AI Engineer AIE, plus **81/100** Experiential Learning) and 3× ISRO/IIRS credentialed with hands-on experience across **8 internships**; immediate joiner open to Bengaluru, Hyderabad, Mumbai, and Delhi NCR.
 
 ---
 
@@ -43,6 +43,11 @@ AI/ML Engineer and M.Tech (CSE) scholar specializing in turning machine learning
 - **Codveda Technologies** — Python Development Intern *(Jan 2026 – Feb 2026)*
 - **SkillDzire × AICTE** — Web Development Intern *(May 2025 – Jun 2025)*
 - **Edu-versity × SunAmps** — Data Science Intern & Trainee *(Oct 2024 – Nov 2024)*
+
+### Latest Certifications (22 Verified)
+- 🥇 **NASSCOM FutureSkills Prime (MeitY) × DataMites — Data Science for Beginners (GOLD, NSQF L6):** **98 / 100** (`FSP/2026/12/10664439`, Dec 2026) — [View PDF ↗](https://shiva9555.github.io/kuruva-siva/assets/nasscom-datamites-data-science-gold.pdf)
+- 🥇 **NASSCOM FutureSkills Prime (MeitY) × DataMites — Artificial Intelligence Engineer (AIE, GOLD, NSQF L5):** **85 / 100** (`FSP/2026/12/10664307`, Dec 2026) — [View PDF ↗](https://shiva9555.github.io/kuruva-siva/assets/nasscom-datamites-aie-gold.pdf)
+- 🏅 **NASSCOM FutureSkills Prime (MeitY) — Experiential Learning (NSQF L5):** **81 / 100** · **3× ISRO / IIRS** (Grade A, 100% Att.) · **NPTEL Elite — IIT Kharagpur** (70%)
 
 ### Education
 - **M.Tech in Computer Science (CSE)** *(2026 – 2028, Expected)* — St. Johns College of Engineering & Technology (Autonomous), Yemmiganur, Kurnool, JNTUA
