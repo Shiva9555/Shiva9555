@@ -4,7 +4,7 @@
 
 **AI/ML Engineer • Data Scientist • GenAI & AI Agents • Python Developer**
 
-🌐 **[Portfolio](https://shiva9555.github.io/kuruva-siva/)** · 💼 **[LinkedIn](https://www.linkedin.com/in/kuruva-siva/)** · ✉️ [kuruvasiva1310@gmail.com](mailto:kuruvasiva1310@gmail.com) · 📍 Bengaluru, India — open to relocate (Hyderabad • Mumbai • Delhi NCR)
+🌐 **[Portfolio](https://shiva9555.github.io/kuruva-siva/)** · 💼 **[LinkedIn](https://www.linkedin.com/in/kuruva-siva/)** · ✉️ [kuruvasiva1310@gmail.com](mailto:kuruvasiva1310@gmail.com) · 📍 Kurnool, Andhra Pradesh, India — open to relocate (Bengaluru • Hyderabad • Mumbai • Delhi NCR)
 
 🏅 **NASSCOM Gold ×2** — Python Machine Learning (**98%**) and Data Analytics (**85%**)
 
@@ -47,7 +47,7 @@ Restaurant insights dashboard and analytics/forecasting work built during the Co
 ### 7. Supply Chain Optimization
 Data-driven optimization project for supply-chain analysis and decision-making.
 **Skills:** Python · SQL · Data Analytics · Optimization · Machine Learning  
-🔗 [Repository](https://github.com/Shiva9555/SUPPLY-CHAIN-OPTIMIZATION)
+🔗 [Repository](https://github.com/Shiva9555/SUPPLY-CHAIN-OPTIMAZITION)
 
 ### 8. Portfolio Website — kuruva-siva
 Personal portfolio showcasing projects, skills, certifications, publications and experience.
