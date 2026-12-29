@@ -57,3 +57,46 @@ AI/ML Engineer and M.Tech (CSE) scholar specializing in turning machine learning
 
 ### Connect
 [Portfolio](https://shiva9555.github.io/kuruva-siva/) · [LinkedIn](https://www.linkedin.com/in/kuruva-siva-807b10451) · [Resume PDF](https://shiva9555.github.io/kuruva-siva/assets/Kuruva_Siva_Resume.pdf) · [YouTube (@KuruvaSiva-n6o)](https://www.youtube.com/@KuruvaSiva-n6o) · [Instagram (@classic_rider_x)](https://www.instagram.com/classic_rider_x) · [X](https://x.com/shig4cdt5vdjm6v) · [Gamma](https://kuruva-siva-job9h6h.gamma.site/)
+
+
+---
+
+## About
+
+Aspiring Data Scientist based in Kurnool, Andhra Pradesh, India. B.Tech in Computer Science (Data Science), 2026, and currently pursuing M.Tech in CSE. NASSCOM Gold in Data Science (98%) and Artificial Intelligence Engineer (85%), with 8 internships across Data Science, Machine Learning, Python, and AI.
+
+## Skills
+
+**Python · SQL · Machine Learning · Deep Learning · Data Science · Data Analytics · GenAI · AI Agents · MCP · XGBoost · TensorFlow · Scikit-learn · Power BI · Flask · Docker**
+
+Also: Pandas, NumPy, Computer Vision, NLP, EDA, Feature Engineering, Model Deployment, REST APIs, Git & GitHub.
+
+## Featured Projects
+
+- **Twiggy Genie** — Live AI food-delivery platform with recommendations, cart, and checkout. [Live](https://shiva9555.github.io/twiggy-genie/) · [Code](https://github.com/Shiva9555/twiggy-genie)
+- **Ad Click Fraud Detection** — Published in IJIRT; machine-learning fraud detection. [Code](https://github.com/Shiva9555/Ad_Click_Fraud_Detection)
+- **HematoVision** — Deep-learning blood-cell classification with computer vision. [Code](https://github.com/Shiva9555/HematoVision-Deep-Learning-Based-Blood-Cell-Classification)
+- **NeuroCipher** — Secure messenger with encryption and AI-assisted features. [Code](https://github.com/Shiva9555/NeuroCipher-Secure-Messenger)
+- **Customer Transaction Prediction & ML Analytics** — Predictive modelling and analytics for customer transactions, churn, and business insights using Python, SQL, Scikit-learn, and XGBoost.
+- **Portfolio** — [Live portfolio](https://shiva9555.github.io/kuruva-siva/) · [Code](https://github.com/Shiva9555/kuruva-siva)
+
+## Certifications
+
+- NASSCOM FutureSkills Prime × DataMites — Data Science, **Gold, 98%**
+- NASSCOM FutureSkills Prime × DataMites — Artificial Intelligence Engineer, **Gold, 85%**
+
+## Education
+
+- **M.Tech in Computer Science & Engineering** — Pursuing
+- **B.Tech in Computer Science (Data Science)** — 2026
+
+## Open to Work
+
+Open to **Data Scientist / AI Engineer / Data Analyst** roles. **Immediate joiner**, based in Kurnool, Andhra Pradesh, and open to relocate anywhere in India; also open to remote and hybrid roles.
+
+## Contact
+
+- Portfolio: https://shiva9555.github.io/kuruva-siva/
+- LinkedIn: https://www.linkedin.com/in/kuruva-siva/
+- Email: kuruvasiva1310@gmail.com
+- GitHub: https://github.com/Shiva9555
