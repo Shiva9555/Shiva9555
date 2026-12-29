@@ -15,24 +15,24 @@ I build practical machine-learning, deep-learning, data-analytics and GenAI appl
 ## ⭐ Best 10 Projects & Work
 
 ### 1. Twiggy Genie — AI Agent / MCP Application
-Autonomous multi-tool AI agent with tool orchestration, memory and MCP integration, deployed as a live web application.
-**Skills:** Python · GenAI · AI Agents · MCP · LLM APIs · Deployment  
-🔗 [Live App](https://twiggy-genie-ai.onrender.com/) · [Repository](https://github.com/Shiva9555/Twiggy-Genie)
+AI-powered food-delivery assistant: a LangGraph multi-agent system using MCP (Model Context Protocol) to place real Swiggy orders, with a custom glassmorphic frontend, JWT authentication and a persistent order ledger.
+**Skills:** Python · GenAI · AI Agents · MCP · LangGraph · LLM APIs · JWT · Deployment  
+🔗 [Live App](https://twiggy-genie-ai.onrender.com/) · [Repository](https://github.com/Shiva9555/twiggy-genie)
 
 ### 2. Ad Click Fraud Detection — IJIRT Published Research
-Machine-learning system for detecting fraudulent ad clicks, published in IJIRT.
-**Skills:** Python · XGBoost · Machine Learning · Classification · Feature Engineering · Research  
-🔗 [Repository](https://github.com/Shiva9555/Ad-Click-Fraud-Detection)
+Machine-learning and deep-learning system for detecting fraudulent ad clicks, published in IJIRT.
+**Skills:** Python · XGBoost · Machine Learning · Deep Learning · Classification · Feature Engineering  
+🔗 [Repository](https://github.com/Shiva9555/Ad_Click_Fraud_Detection_Using_Machine_Learning_and_Deep-_Learning_Algorithm)
 
 ### 3. HematoVision — Blood Cell Classification
-Deep-learning image classification for blood-cell analysis using CNNs and transfer learning.
+Deep-learning image classification for blood-cell analysis using CNNs and transfer learning (MobileNetV2 / ResNet50).
 **Skills:** Python · CNN · Transfer Learning · Deep Learning · Computer Vision · TensorFlow/Keras  
-🔗 [Repository](https://github.com/Shiva9555/HematoVision-Blood-Cell-Classification)
+🔗 [Repository](https://github.com/Shiva9555/HematoVision-Advanced-Blood-Cell-Classification-Using-Transfer-Learning)
 
-### 4. NeuroCipher
-AI/ML project exploring intelligent, data-driven problem solving with Python.
-**Skills:** Python · Machine Learning · Deep Learning · Data Science  
-🔗 [Repository](https://github.com/Shiva9555/NeuroCipher)
+### 4. NeuroCipher — Secure Messenger
+End-to-end encrypted secure messenger built with Python (Flask, WebSockets and AES-256-GCM encryption).
+**Skills:** Python · Flask · WebSockets · Cryptography · Cybersecurity · Real-Time Applications  
+🔗 [Repository](https://github.com/Shiva9555/NeuroCipher-Secure-Messenger)
 
 ### 5. Customer Transaction Prediction — DataMites
 Capstone-style machine-learning project predicting customer transaction behaviour.
@@ -40,14 +40,14 @@ Capstone-style machine-learning project predicting customer transaction behaviou
 🔗 [Portfolio project showcase](https://shiva9555.github.io/kuruva-siva/) · [All repositories](https://github.com/Shiva9555?tab=repositories)
 
 ### 6. ML Analytics & Forecasting / Cognifyz Dashboard
-Analytics and forecasting work with interactive dashboards for business insights.
+Restaurant insights dashboard and analytics/forecasting work built during the Cognifyz internship.
 **Skills:** Python · SQL · Machine Learning · Forecasting · Data Analytics · Dashboarding  
-🔗 [Cognifyz Repository](https://github.com/Shiva9555/Cognifyz-Data-Science-Internship) · [Portfolio](https://shiva9555.github.io/kuruva-siva/)
+🔗 [Cognifyz Repository](https://github.com/Shiva9555/Cognifyz-Restaurant-Insights-Dashboard-) · [Portfolio](https://shiva9555.github.io/kuruva-siva/)
 
 ### 7. Supply Chain Optimization
 Data-driven optimization project for supply-chain analysis and decision-making.
 **Skills:** Python · SQL · Data Analytics · Optimization · Machine Learning  
-🔗 [Repository](https://github.com/Shiva9555/Supply-Chain-Optimization)
+🔗 [Repository](https://github.com/Shiva9555/SUPPLY-CHAIN-OPTIMIZATION)
 
 ### 8. Portfolio Website — kuruva-siva
 Personal portfolio showcasing projects, skills, certifications, publications and experience.
@@ -57,7 +57,7 @@ Personal portfolio showcasing projects, skills, certifications, publications and
 ### 9. Data Science Internship Projects — Edu-versity / Cognifyz
 Hands-on internship projects covering EDA, machine learning, analytics and reporting.
 **Skills:** Python · SQL · EDA · Machine Learning · Data Visualization · Reporting  
-🔗 [Cognifyz Repository](https://github.com/Shiva9555/Cognifyz-Data-Science-Internship) · [All internship repositories](https://github.com/Shiva9555?tab=repositories)
+🔗 [Cognifyz Repository](https://github.com/Shiva9555/Cognifyz-Restaurant-Insights-Dashboard-) · [All internship repositories](https://github.com/Shiva9555?tab=repositories)
 
 ### 10. AI Tools Workflow for Data Science & GenAI
 I use AI tools as part of my development and research workflow — for prompt engineering, prototyping, analysis, documentation and building AI-agent applications. Twiggy Genie (above) is a working example of this workflow in practice.
