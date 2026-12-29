@@ -66,6 +66,21 @@ I use AI tools as part of my development and research workflow — for prompt en
 
 ---
 
+### 11-20. New Portfolio Projects
+
+11. [AI Resume Screener](https://github.com/Shiva9555/ai-resume-screener-python) — Python NLP, TF-IDF, cosine similarity
+12. [Customer Churn Prediction](https://github.com/Shiva9555/customer-churn-prediction-ml) — XGBoost, EDA, feature engineering
+13. [Sentiment Analysis NLP](https://github.com/Shiva9555/sentiment-analysis-nlp) — TF-IDF + Logistic Regression
+14. [House Price Prediction](https://github.com/Shiva9555/house-price-prediction-ml) — XGBoost regression
+15. [SQL Data Analytics](https://github.com/Shiva9555/sql-data-analytics-project) — joins, CTEs, window functions
+16. [GenAI RAG Chatbot](https://github.com/Shiva9555/genai-rag-chatbot) — LangChain concepts, embeddings, prompt engineering
+17. [AI Agent MCP Server](https://github.com/Shiva9555/ai-agent-mcp-server) — MCP tools for AI agents
+18. [ChatGPT / Claude / Gemini AI Tools Toolkit](https://github.com/Shiva9555/chatgpt-claude-ai-tools-toolkit) — prompt toolkit for Data Science
+19. [Power BI Sales Dashboard](https://github.com/Shiva9555/powerbi-sales-dashboard) — DAX measures, star schema
+20. [Computer Vision Image Classifier](https://github.com/Shiva9555/computer-vision-image-classifier) — CNN transfer learning, TensorFlow/Keras
+
+---
+
 ## 🛠️ Core Skills
 
 **Languages & Data:** Python · SQL · Pandas · NumPy  
