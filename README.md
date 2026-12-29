@@ -19,7 +19,7 @@ AI/ML Engineer and M.Tech (CSE) scholar specializing in turning machine learning
    - Built for **India AI Open · Round 2 (AI Engineer — Build)**: serves **120 seeded restaurants & 3,000 dishes across 6 Indian cities** over a remote **Streamable HTTP `/mcp`** server with per-user **Bearer Token Auth** and code-enforced guardrails (diet, allergens, **> ₹2,000** double confirm, prompt-injection defense).
 
 2. 📄 **Ad Click Fraud Detection (IJIRT 2026 Published Research)** | *Python, XGBoost, Scikit-Learn, Feature Engineering*
-   - **[Read Paper ↗](https://ijirt.org/article?manuscript=193094)** · **[GitHub ↗](https://github.com/Shiva9555/Ad_Click_Fraud_Detection_Using_Machine_Learning_and_Deep-_Learning_Algorithm)**
+   - **[Read Paper ↗](https://ijirt.org/article?manuscript=193094)** · **[GitHub ↗](https://github.com/Shiva9555/Ad_Click_Fraud_Detection_Using_Machine_Learning_and_Deep-_Learning_Algorithm_Using_Machine_Learning_and_Deep-_Learning_Algorithm)**
    - Developed an **XGBoost & ensemble ML/DL** pipeline on **64,724+ records** achieving **98.99% reported accuracy**; published in **IJIRT Vol. 12 Issue 9 (Feb 2026 • pp. 3654–3660 • ISSN 2349-6002 • Reg. ID 193094)**.
 
 3. 🧬 **HematoVision — Blood-Cell Image Classifier** | *TensorFlow, Keras, Transfer Learning, Flask REST API, React.js*
@@ -56,7 +56,7 @@ AI/ML Engineer and M.Tech (CSE) scholar specializing in turning machine learning
 - **SSC (Class X)** *(2018)* — Board of Secondary Education, AP • Sri Chaitanya E.M. High School, Kurnool *(GPA 9.0 / 10)*
 
 ### Connect
-[Portfolio](https://shiva9555.github.io/kuruva-siva/) · [LinkedIn](https://www.linkedin.com/in/kuruva-siva-807b10451) · [Resume PDF](https://shiva9555.github.io/kuruva-siva/assets/Kuruva_Siva_Resume.pdf) · [YouTube (@KuruvaSiva-n6o)](https://www.youtube.com/@KuruvaSiva-n6o) · [Instagram (@classic_rider_x)](https://www.instagram.com/classic_rider_x) · [X](https://x.com/shig4cdt5vdjm6v) · [Gamma](https://kuruva-siva-job9h6h.gamma.site/)
+[Portfolio](https://shiva9555.github.io/kuruva-siva/) · [LinkedIn](https://www.linkedin.com/in/kuruva-siva/) · [Resume PDF](https://shiva9555.github.io/kuruva-siva/assets/Kuruva_Siva_Resume.pdf) · [YouTube (@KuruvaSiva-n6o)](https://www.youtube.com/@KuruvaSiva-n6o) · [Instagram (@classic_rider_x)](https://www.instagram.com/classic_rider_x) · [X](https://x.com/shig4cdt5vdjm6v) · [Gamma](https://kuruva-siva-job9h6h.gamma.site/)
 
 
 ---
@@ -73,9 +73,9 @@ Also: Pandas, NumPy, Computer Vision, NLP, EDA, Feature Engineering, Model Deplo
 
 ## Featured Projects
 
-- **Twiggy Genie** — Live AI food-delivery platform with recommendations, cart, and checkout. [Live](https://shiva9555.github.io/twiggy-genie/) · [Code](https://github.com/Shiva9555/twiggy-genie)
-- **Ad Click Fraud Detection** — Published in IJIRT; machine-learning fraud detection. [Code](https://github.com/Shiva9555/Ad_Click_Fraud_Detection)
-- **HematoVision** — Deep-learning blood-cell classification with computer vision. [Code](https://github.com/Shiva9555/HematoVision-Deep-Learning-Based-Blood-Cell-Classification)
+- **Twiggy Genie** — Live AI food-delivery platform with recommendations, cart, and checkout. [Live](https://twiggy-genie.onrender.com) · [Code](https://github.com/Shiva9555/twiggy-genie)
+- **Ad Click Fraud Detection** — Published in IJIRT; machine-learning fraud detection. [Code](https://github.com/Shiva9555/Ad_Click_Fraud_Detection_Using_Machine_Learning_and_Deep-_Learning_Algorithm)
+- **HematoVision** — Deep-learning blood-cell classification with computer vision. [Code](https://github.com/Shiva9555/HematoVision-Advanced-Blood-Cell-Classification-Using-Transfer-Learning)
 - **NeuroCipher** — Secure messenger with encryption and AI-assisted features. [Code](https://github.com/Shiva9555/NeuroCipher-Secure-Messenger)
 - **Customer Transaction Prediction & ML Analytics** — Predictive modelling and analytics for customer transactions, churn, and business insights using Python, SQL, Scikit-learn, and XGBoost.
 - **Portfolio** — [Live portfolio](https://shiva9555.github.io/kuruva-siva/) · [Code](https://github.com/Shiva9555/kuruva-siva)
