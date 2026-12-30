@@ -103,3 +103,5 @@ I use AI tools as part of my development and research workflow — for prompt en
 🌐 **[Portfolio](https://shiva9555.github.io/kuruva-siva/)** · 💼 **[LinkedIn](https://www.linkedin.com/in/kuruva-siva/)** · ▶️ **[YouTube](https://youtube.com/@KuruvaSivaDataScience)** · 𝕏 **[X](https://x.com/datasciencesiva)** · ✉️ [kuruvasiva1310@gmail.com](mailto:kuruvasiva1310@gmail.com)
 
 **Open to Work — Immediate Joiner.** Recruiters and collaborators are welcome to reach out.
+
+🔬 **[ORCID](https://orcid.org/0009-0009-2055-0994)** · 📚 **[IEEE Xplore](https://ieeexplore.ieee.org/author/805070342135033)** · 👥 **[IEEE Collabratec](https://ieee-collabratec.ieee.org/app/p/805070342135033)** · 🐙 **[GitHub](https://github.com/Shiva9555)**
