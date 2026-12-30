@@ -2,11 +2,11 @@
 
 ## 🟢 Open to Work — Immediate Joiner
 
-**AI/ML Engineer • Data Scientist • GenAI & AI Agents • Python Developer**
+**AI/ML Engineer • Data Scientist • GenAI & AI Agents • Python/Backend Developer**
 
-🌐 **[Portfolio](https://shiva9555.github.io/kuruva-siva/)** · 💼 **[LinkedIn](https://www.linkedin.com/in/kuruva-siva/)** · ✉️ [kuruvasiva1310@gmail.com](mailto:kuruvasiva1310@gmail.com) · 📍 Kurnool, Andhra Pradesh, India — open to relocate (Bengaluru • Hyderabad • Mumbai • Delhi NCR)
+🌐 **[Portfolio](https://shiva9555.github.io/kuruva-siva/)** · 💼 **[LinkedIn](https://www.linkedin.com/in/kuruva-siva/)** · ▶️ **[YouTube](https://youtube.com/@KuruvaSivaDataScience)** · 𝕏 **[X](https://x.com/datasciencesiva)** · ✉️ [kuruvasiva1310@gmail.com](mailto:kuruvasiva1310@gmail.com) · 📍 Kurnool, Andhra Pradesh, India — open to relocate (Bengaluru • Hyderabad • Mumbai • Delhi NCR)
 
-🏅 **NASSCOM Gold ×2** — Python Machine Learning (**98%**) and Data Analytics (**85%**)
+🏅 **2x NASSCOM Gold — Data Science (98%) and Artificial Intelligence Engineer (AIE) (85%)**
 
 I build practical machine-learning, deep-learning, data-analytics and GenAI applications with **Python, SQL, Machine Learning, Deep Learning, GenAI, AI Agents and MCP (Model Context Protocol)**.
 
@@ -15,9 +15,9 @@ I build practical machine-learning, deep-learning, data-analytics and GenAI appl
 ## ⭐ Best 10 Projects & Work
 
 ### 1. Twiggy Genie — AI Agent / MCP Application
-AI-powered food-delivery assistant: a LangGraph multi-agent system using MCP (Model Context Protocol) to place real Swiggy orders, with a custom glassmorphic frontend, JWT authentication and a persistent order ledger.
+AI-powered food-ordering agent and remote Streamable HTTP MCP server serving 120 restaurants and 3,000 dishes across 6 cities via real tool calling. Built with Node.js, TypeScript, React/Vite, SQLite and SSE, with per-user bearer-token auth and code-enforced guardrails (diet, allergens, Rs. 2,000+ double confirmation, prompt-injection defense).
 **Skills:** Python · GenAI · AI Agents · MCP · LangGraph · LLM APIs · JWT · Deployment  
-🔗 [Live App](https://twiggy-genie-ai.onrender.com/) · [Repository](https://github.com/Shiva9555/twiggy-genie)
+🔗 [Live App](https://twiggy-genie-z17c.onrender.com/) · [Repository](https://github.com/Shiva9555/twiggy-genie)
 
 ### 2. Ad Click Fraud Detection — IJIRT Published Research
 Machine-learning and deep-learning system for detecting fraudulent ad clicks, published in IJIRT.
@@ -91,8 +91,8 @@ I use AI tools as part of my development and research workflow — for prompt en
 
 ## 🎓 Highlights
 
-- 🏅 NASSCOM Gold — Python Machine Learning, **98%**
-- 🏅 NASSCOM Gold — Data Analytics, **85%**
+- 🏅 NASSCOM Gold — Data Science, **98%**
+- 🏅 NASSCOM Gold — Artificial Intelligence Engineer (AIE), **85%**
 - 📄 IJIRT published research on Ad Click Fraud Detection
 - 🟢 **Open to Work — Immediate Joiner** for AI/ML Engineer, Data Scientist, GenAI and Python roles
 
@@ -100,6 +100,6 @@ I use AI tools as part of my development and research workflow — for prompt en
 
 ## 🤝 Let's Connect
 
-🌐 **[Portfolio](https://shiva9555.github.io/kuruva-siva/)** · 💼 **[LinkedIn](https://www.linkedin.com/in/kuruva-siva/)** · ✉️ [kuruvasiva1310@gmail.com](mailto:kuruvasiva1310@gmail.com)
+🌐 **[Portfolio](https://shiva9555.github.io/kuruva-siva/)** · 💼 **[LinkedIn](https://www.linkedin.com/in/kuruva-siva/)** · ▶️ **[YouTube](https://youtube.com/@KuruvaSivaDataScience)** · 𝕏 **[X](https://x.com/datasciencesiva)** · ✉️ [kuruvasiva1310@gmail.com](mailto:kuruvasiva1310@gmail.com)
 
 **Open to Work — Immediate Joiner.** Recruiters and collaborators are welcome to reach out.
