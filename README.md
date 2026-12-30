@@ -104,4 +104,4 @@ I use AI tools as part of my development and research workflow — for prompt en
 
 **Open to Work — Immediate Joiner.** Recruiters and collaborators are welcome to reach out.
 
-🔬 **[ORCID](https://orcid.org/0009-0009-2055-0994)** · 📚 **[IEEE Xplore](https://ieeexplore.ieee.org/author/805070342135033)** · 👥 **[IEEE Collabratec](https://ieee-collabratec.ieee.org/app/p/805070342135033)** · 🐙 **[GitHub](https://github.com/Shiva9555)**
+🔬 **[ORCID](https://orcid.org/0009-0009-2055-0994)** · 📚 **[IEEE Xplore](https://ieeexplore.ieee.org/author/805070342135033)** · 👥 **[IEEE Collabratec](https://ieee-collabratec.ieee.org/app/p/SivaKuruva1227658)** · 🐙 **[GitHub](https://github.com/Shiva9555)**
