@@ -105,3 +105,32 @@ I use AI tools as part of my development and research workflow — for prompt en
 **Open to Work — Immediate Joiner.** Recruiters and collaborators are welcome to reach out.
 
 🔬 **[ORCID](https://orcid.org/0009-0009-2055-0994)** · 📚 **[IEEE Xplore](https://ieeexplore.ieee.org/author/805070342135033)** · 👥 **[IEEE Collabratec](https://ieee-collabratec.ieee.org/app/p/SivaKuruva1227658)** · 🐙 **[GitHub](https://github.com/Shiva9555)**
+
+---
+
+## 🇮🇳 IndiaWorkGuide — Daily Jobs
+
+Daily verified fresher, government and MNC job updates for India.
+
+- 🌐 **Daily Jobs:** [IndiaWorkGuide Jobs](https://shiva9555.github.io/kuruva-siva/jobs.html)
+- 📸 Instagram: [@indiaworkguide](https://www.instagram.com/indiaworkguide/)
+- ▶️ YouTube: [@indiaworkguide](https://www.youtube.com/@indiaworkguide)
+- 𝕏 X: [@indiaworkguide](https://x.com/indiaworkguide)
+- ✈️ Telegram: [@indiaworkguide](https://t.me/indiaworkguide)
+- 💼 LinkedIn: [IndiaWorkGuide](https://www.linkedin.com/company/indiaworkguide)
+
+## 🔬 Research
+
+- 🎓 [Google Scholar](https://scholar.google.com/citations?hl=en&user=SENR0AQAAAAJ)
+- 🔬 [ORCID](https://orcid.org/0009-0009-2055-0994)
+- 👥 [IEEE Collabratec](https://ieee-collabratec.ieee.org/app/p/KuruvaSiva1227658)
+- 📄 IJIRT paper — *Ad Click Fraud Detection Using Machine Learning and Deep Learning Algorithm*: [Repository](https://github.com/Shiva9555/Ad_Click_Fraud_Detection_Using_Machine_Learning_and_Deep-_Learning_Algorithm)
+
+## ⭐ Featured Project
+
+### Twiggy Genie — AI Agent / MCP
+
+AI-powered food-ordering agent and remote Streamable HTTP MCP (Model Context Protocol) server.
+
+- 🔗 [Live App](https://twiggy-genie-z17c.onrender.com/)
+- 🐙 [Repository](https://github.com/Shiva9555/twiggy-genie)
